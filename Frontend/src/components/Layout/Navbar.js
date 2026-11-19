@@ -175,9 +175,11 @@ const Navbar = () => {
 
           {/* Right side buttons */}
           <div className="hidden lg:flex items-center space-x-6">
-            {/* Book Now Button */}
+            {/* Book Your Tax Appt Button */}
             <motion.a
-              href="/financial-help"
+              href="https://api.leadconnectorhq.com/widget/bookings/tax-appt-msc"
+              target="_blank"
+              rel="noopener noreferrer"
               className={`px-8 py-3 rounded-full font-semibold transition-all duration-500 relative overflow-hidden group ${
                 isScrolled
                   ? 'bg-gradient-to-r from-[#93268f] to-[#93268a] text-white hover:from-[#842f81] hover:to-[#e256d6] shadow-xl hover:shadow-2xl'
@@ -195,7 +197,7 @@ const Navbar = () => {
                 whileHover={{ x: '100%' }}
                 transition={{ duration: 0.6 }}
               />
-              <span className="relative z-10">Book Now</span>
+              <span className="relative z-10">Book Your Tax Appt</span>
             </motion.a>
 
         
