@@ -287,7 +287,22 @@ const Navbar = () => {
                   );
                 })}
               </div>
-            
+
+              {/* Mobile Book Your Tax Appt Button */}
+              <motion.a
+                href="https://api.leadconnectorhq.com/widget/bookings/tax-appt-msc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block px-8 py-4 rounded-full text-center font-semibold bg-[#f4b342] text-gray-900 hover:bg-[#e5a230] shadow-lg transition-all duration-300"
+                onClick={() => setIsOpen(false)}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: (navigation.length + companyDropdown.length) * 0.1, duration: 0.4 }}
+                whileTap={{ scale: 0.98 }}
+              >
+                Book Your Tax Appt
+              </motion.a>
+
             </div>
           </motion.div>
         )}
