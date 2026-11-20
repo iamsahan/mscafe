@@ -180,10 +180,10 @@ const Navbar = () => {
               href="https://api.leadconnectorhq.com/widget/bookings/tax-appt-msc"
               target="_blank"
               rel="noopener noreferrer"
-              className={`px-8 py-3 rounded-full font-semibold transition-all duration-500 relative overflow-hidden group ${
+              className={`px-8 py-3 rounded-full font-semibold bg-[#f4b342] text-gray-900 hover:bg-[#e5a230] transition-all duration-500 relative overflow-hidden group ${
                 isScrolled
-                  ? 'bg-gradient-to-r from-[#93268f] to-[#93268a] text-white hover:from-[#842f81] hover:to-[#e256d6] shadow-xl hover:shadow-2xl'
-                  : 'bg-white/20 text-white backdrop-blur-md hover:bg-white/30 border-2 border-white/30 hover:border-white/50 shadow-lg hover:shadow-xl'
+                  ? 'shadow-xl hover:shadow-2xl'
+                  : 'shadow-lg hover:shadow-xl'
               }`}
               whileHover={{ scale: 1.08, y: -2 }}
               whileTap={{ scale: 0.98 }}
