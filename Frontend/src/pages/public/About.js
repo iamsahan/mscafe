@@ -56,7 +56,7 @@ const About = () => {
     {
       title: 'Tax Education & Training',
       description: 'Comprehensive courses designed to help you become a certified tax professional with ongoing support.',
-      features: ['IRS Approved Courses', 'Hands-on Training', 'Certification Support', 'Continuing Education']
+      features: ['Professional Tax Courses', 'Hands-on Training', 'Certification Support', 'Continuing Education']
     },
     {
       title: 'Financial Advisory Services',

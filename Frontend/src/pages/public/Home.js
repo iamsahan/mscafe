@@ -348,7 +348,7 @@ const Home = () => {
                 "@type": "WebPage",
                 "@id": "https://moneysolutioncafe.com/tax-professional",
                 "name": "Become a Tax Professional",
-                "description": "Comprehensive tax education, IRS approved courses, hands-on training, and professional certification.",
+                "description": "Comprehensive tax education, professional tax preparation courses, hands-on training, and professional certification.",
                 "url": "https://moneysolutioncafe.com/tax-professional"
               },
               {

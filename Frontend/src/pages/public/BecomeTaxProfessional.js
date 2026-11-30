@@ -101,11 +101,11 @@ const BecomeTaxProfessional = () => {
         <title>Become a Tax Professional | Tax Education | Money Solution Cafe</title>
         <meta 
           name="description" 
-          content="Launch your career in tax preparation with professional courses, IRS approved training, mentoring, and continuing education at Money Solution Cafe." 
+          content="Launch your career in tax preparation with professional courses, hands-on training, mentoring, and continuing education at Money Solution Cafe." 
         />
         <link rel="canonical" href="https://moneysolutioncafe.com/tax-professional" />
         <meta property="og:title" content="Become a Tax Professional | Money Solution Cafe" />
-        <meta property="og:description" content="Launch your career in tax preparation with professional courses, IRS approved training, and mentoring." />
+        <meta property="og:description" content="Launch your career in tax preparation with professional courses, hands-on training, and mentoring." />
         <meta property="og:url" content="https://moneysolutioncafe.com/tax-professional" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">
