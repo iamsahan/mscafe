@@ -22,6 +22,7 @@ import BuyCourse from './pages/public/BuyCourse';
 import BuyService from './pages/public/BuyService';
 import PriorityTradelines from './pages/public/PriorityTradelines';
 import Chat from './pages/public/Chat';
+import TaxPreparation from './pages/public/TaxPreparation';
 
 // Admin Pages
 import AdminLogin from './pages/admin/AdminLogin';
@@ -71,6 +72,8 @@ function App() {
                   <Footer />
                 </>
               } />
+              {/* Google Ads landing page: tax services only, no site nav/footer */}
+              <Route path="/tax-preparation" element={<TaxPreparation />} />
               <Route path="/about" element={
                 <>
                   <Navbar />
