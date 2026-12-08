@@ -24,6 +24,7 @@ const trackBookingClick = (location) => {
   try {
     if (typeof window !== "undefined" && typeof window.gtag === "function") {
       window.gtag("event", "book_tax_appointment", { button_location: location });
+      window.gtag("event", "conversion", { send_to: "AW-11205459902/lHy6CLyAl8gdEL7_lt8p" });
     }
   } catch (e) {
     // tracking must never block the booking link
@@ -34,6 +35,7 @@ const trackCallClick = () => {
   try {
     if (typeof window !== "undefined" && typeof window.gtag === "function") {
       window.gtag("event", "call_tax_office");
+      window.gtag("event", "conversion", { send_to: "AW-11205459902/FckLCL-Al8gdEL7_lt8p" });
     }
   } catch (e) {}
 };
